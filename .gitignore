@@ -1,0 +1,255 @@
+# Local backup of previous Git history after repository reinitialization
+.git_old/
+
+# ==============================
+# 通用 .gitignore 模板
+# 适合 Python / 深度学习 / 机器学习项目
+# 以后可以直接复制到新项目里使用
+# ==============================
+
+
+# ==============================
+# Python 缓存文件
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+
+# ==============================
+# Python 虚拟环境
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+conda-meta/
+
+
+# ==============================
+# 编辑器 / IDE 配置
+# 如果你想共享 VS Code 配置，可以删除 .vscode/ 这一行
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+
+# ==============================
+# 系统自动生成文件
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ==============================
+# Jupyter Notebook 缓存
+# ==============================
+.ipynb_checkpoints/
+
+
+# ==============================
+# 本地环境变量和密钥
+# 注意：不要把真实密钥提交到 Git
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.template
+*.key
+*.pem
+
+
+# ==============================
+# Python 打包 / 构建产物
+# ==============================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+
+# ==============================
+# 日志和临时文件
+# ==============================
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+logs/
+cache/
+.cache/
+
+
+# ==============================
+# 训练输出目录
+# 保留目录本身和 .gitkeep，不提交里面的训练结果
+# ==============================
+runs/**
+!runs/
+!runs/.gitkeep
+
+weights/**
+!weights/
+!weights/.gitkeep
+
+checkpoints/**
+!checkpoints/
+!checkpoints/.gitkeep
+
+checkpoint/**
+!checkpoint/
+!checkpoint/.gitkeep
+
+
+# ==============================
+# 数据集目录
+# 数据通常很大，不建议提交到 Git
+# 保留目录结构、.gitkeep 和 README.md
+# ==============================
+dataset/**
+!dataset/
+!dataset/**/
+!dataset/**/.gitkeep
+!dataset/**/README.md
+
+data/**
+!data/
+!data/**/
+!data/**/.gitkeep
+!data/**/README.md
+
+datasets/**
+!datasets/
+!datasets/**/
+!datasets/**/.gitkeep
+!datasets/**/README.md
+
+
+# ==============================
+# 模型权重 / 导出模型
+# ==============================
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.tflite
+*.h5
+*.pb
+*.pkl
+*.pickle
+*.joblib
+
+
+# ==============================
+# 数据缓存 / 中间特征文件
+# ==============================
+*.npy
+*.npz
+*.mat
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+*.arrow
+*.hdf5
+*.lmdb
+*.db
+*.sqlite
+*.sqlite3
+
+
+# ==============================
+# 可视化和实验工具输出
+# ==============================
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+events.out.tfevents*
+
+
+# ==============================
+# 推理结果 / 本地输出
+# ==============================
+output/
+outputs/
+results/
+result/
+predict/
+predictions/
+inference/
+infer/
+artifacts/
+bird.jpg
+
+
+# ==============================
+# 本地图片 / 推理输入图片
+# 如需提交少量示例图，可以在这里用 !path/to/example.png 单独取消忽略
+# ==============================
+img_path/
+image_pth/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.gif
+*.jfif
+*.avif
+*.heic
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+
+# ==============================
+# 大文件压缩包
+# 如果确实需要提交小型样例压缩包，可以单独取消忽略
+# ==============================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.zst
+*.rar
+*.7z
+
+
+# ==============================
+# 前端 / Node 项目常见产物
+# 如果项目不用前端，保留也没关系
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.next/
+.nuxt/
+vite.config.*.timestamp-*
